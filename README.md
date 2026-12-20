@@ -4,7 +4,7 @@
 
 ## 📥 最新版
 
-**v4.3.0（versionCode 97）** · arm64 · Android 8+（沉浸式需 Android 11+）
+**v4.3.1（versionCode 98）** · arm64 · Android 8+（沉浸式需 Android 11+）
 
 **https://github.com/Sideroca/SpeedTrans-downloads/releases/latest/download/SpeedTrans.apk**
 
@@ -12,10 +12,9 @@
 
 ## 🆕 本次更新
 
-- **历史页增强**：每条显示模型名 / 模式 / 原文与译文字数 / token；可翻月日历精确选日期；搜索支持日期与关键词组合；页内「Aa 字号」调节。
-- **Token 统计**：精确读取服务商 usage（无 usage 的接口按字数估算并标 `≈`）；历史页顶部看今日 / 近 7 天 / 累计 / 按模型明细。
-- **译文文字颜色**：悬浮面板 + 沉浸式均可自定义（跟随主题/页面、预设色块、HEX）。
-- **悬浮页自定义壁纸**：选图 → 按面板比例取景 → 遮罩浓度可调；后台解码缓存，不拖慢首字。
-- **工程体检**：`tools/check.sh`（编译/检查判决与日志）+ `tools/preflight_check.py`（启动顺序 / R.id 静态检查）。
+- **修复悬浮页壁纸第二次打开消失**：缓存命中时不再误判未 attach 而跳过（首次打开/重启后均正常）。
+- **状态条颜色「跟随主题」对齐**：去掉多余左缩进，与色块/页面内容左对齐并统一高度。
+- **取色弹窗排版修正**：预览与文字垂直居中、跟随按钮全宽对齐、弹窗高度自适应。
+- 含 v4.3.0 全部内容：历史日历/字号/模型/字数/token、token 统计、译文文字颜色、悬浮页自定义壁纸、工程体检脚本。
 
 源码与文档：[Sideroca/SpeedTrans](https://github.com/Sideroca/SpeedTrans)
